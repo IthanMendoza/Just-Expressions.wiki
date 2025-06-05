@@ -1,26 +1,31 @@
 # JUST EXPRESSIONS 2.0
-This wiki is also valid for any other resource packs that uses the animated features within this pack has such as _**Fresh Moves**_ and **_Detailed Animations_** (The version that integrates with Just expressions)
+This wiki also applies to other resource packs that use the animated features included in this pack, such as Fresh Moves and Detailed Animations (the version that integrates with Just Expressions).
 
-This resource pack seeks to give the player entity enhanced animations based on the [**_Fresh Animations_**](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) resource pack made by **_FreshLX_**.
+Just Expressions is a resource pack that adds enhanced facial animations to the player model, inspired by the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) pack created by FreshLX.
 
-**The pack has undergone a big rework in its 2.0 version so expect changes in the way you add animated features to your current skin image file**
+> **The pack has undergone a big rework in its 2.0 version so expect changes in the way you add animated features to your current skin image file**
 
-## WHAT CAN YOU FIND WITHIN THIS WIKI
-* The guides to animate all the facial features supported by the pack. (Check the index to search fo them →)
-* Tips to make some tweaks to the pack. Like enabling thin-eyebrows or thin-eyelashes.
-* A guide to integrate these animated facial features to any animated player resource pack (You can't merge this pack with other player animation resource packs in the resource pack menu in-game)
+## What You'll Find in This Wiki
+* Step-by-step guides for animating all supported facial features (check the index to navigate).
+* Tips for customizing the pack, like enabling thin eyebrows or eyelashes.
+* A tutorial for integrating these animated facial features into any compatible animated player resource pack.
 
-If you want to see all the animated eyes and face features this pack has in a compact way, click here.
+⚠️ Note: You cannot combine this pack with other player animation packs via the in-game resource pack menu.
 
-## TLDR GUIDE
-Click in the resalted words for a quick introduction to the concept
+👉 Want a quick overview of all animated eye and face features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/Home/_edit#).
 
-1. Get the skin image file you want to add the animated facial features
-2. Open a program that allows to edit low resolution images (Blockbench is highly recommended, it has an online and offline version)
-3. Within this wiki search for the facial features you want to animate in your player face.
-4. Use the correspondent guide to edit your skin file image with your selected program.
-5. With the edits done use this new edited skin image file and use it as your former skin image file (Upload it to the Minecraft page skin change, your launcher skin changer, Essential skin changer, etc.)
+## TLDR Setup Guide
+Click the highlighted words for quick definitions and extra help.
 
-These five steps can be seen in the following video.
+1. Get the skin image file you want to enhance with animated facial features.
+> You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
+2. Open an image editor that supports low-resolution editing. 
+> Blockbench is highly recommended and is available both as an online tool and a downloadable app.
+3. Use this wiki to find the eye-types or facial features you want to animate.
+4. Follow the related guide to edit your skin file with your chosen editor.
+5. Replace your original skin file with the new animated version. 
+> Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
+
+📺 You can watch all five steps demonstrated in the following video:
 
 
