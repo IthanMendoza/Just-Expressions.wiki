@@ -8,7 +8,7 @@ Just Expressions is a resource pack that adds enhanced facial animations to the 
 ## What You'll Find in This Wiki
 * Step-by-step guides for animating all supported facial features (check the index to navigate).
 * Tips for customizing the pack, like enabling thin eyebrows or eyelashes.
-* A tutorial for integrating these animated facial features into any compatible animated player resource pack.
+* A tutorial for integrating these animated facial features into any player animation resource pack.
 
 ⚠️ Note: You cannot combine this pack with other player animation packs via the in-game resource pack menu.
 
@@ -21,11 +21,13 @@ Click the highlighted words for quick definitions and extra help.
 > You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
 2. Open an image editor that supports low-resolution editing. 
 > Blockbench is highly recommended and is available both as an online tool and a downloadable app.
-3. Use this wiki to find the eye-types or facial features you want to animate.
+3. Use this wiki to find guides for the eye types or facial features you want to animate.
+> Editing your skin file involves adding extra pixels to specific areas. The exact placement of these pixels is explained in each corresponding guide.
 4. Follow the related guide to edit your skin file with your chosen editor.
+> You can also use Photoshop, but Blockbench remains more intuitive and user-friendly for this purpose.
 5. Replace your original skin file with the new animated version. 
 > Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
-
+## Tutorial
 📺 You can watch all five steps demonstrated in the following video:
 
 
