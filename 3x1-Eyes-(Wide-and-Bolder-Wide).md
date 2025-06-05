@@ -1,2 +1,3 @@
-## 3x1 Wide Eyes (AKA Enderman Eyes)
-## 3x1 Bolder Wide Eyes 
+# 3x1 EYES
+## Wide Eyes (AKA Enderman Eyes)
+## Bolder Wide Eyes 
