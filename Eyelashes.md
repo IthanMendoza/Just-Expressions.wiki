@@ -1,1 +1,2 @@
-uwu
+# Short Eyelashes (for 2x1 Eyes)
+# Long Eyelashes (for 2x2 Eyes)
