@@ -8,6 +8,7 @@ This wiki also applies to other resource packs that use the animated features in
 ## What You'll Find in This Wiki
 * Step-by-step guides for animating all supported facial features (check the index to navigate).
 * Tips for customizing the pack, like enabling thin eyebrows or thin eyelashes.
+* Fixes for common issues that you may encounter.
 * A tutorial for integrating these animated facial features into any player animation resource pack.
 
 ⚠️ Note: You cannot combine this pack with other player animation packs via the in-game resource pack menu.
