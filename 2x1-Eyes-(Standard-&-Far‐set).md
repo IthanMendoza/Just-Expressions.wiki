@@ -1,5 +1,5 @@
 👉 If you want to see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features).
-> The numbers in the images are for counting pixels.
+
 # Standard Eyes (2x1)
 
 **Bottom Standard Eyes**
