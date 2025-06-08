@@ -1,3 +1,4 @@
+Se all the eye-types and facial features the resource pack has here
 > The numbers in the images are for counting pixels.
 # Standard Eyes (2x1)
 
