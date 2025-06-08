@@ -5,52 +5,99 @@
 **Bottom Standard Eyes**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/81bb7caa-1baa-4336-a55f-208f7dd45e22" alt="stnd1" width="200" height="200">
+  <img src="https://github.com/user-attachments/assets/aa123b02-db64-4f9a-8f63-17743ee17b70" alt="stnd1" width="200" height="200">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ee0715a1-247f-4eb0-a1a5-fef4dad45ea9" alt="stnd1">
+  <img src="https://github.com/user-attachments/assets/09ecdb94-5bd4-4b5c-ba84-a1db1496e949" alt="stnd1">
 </p>
 
 **Lower Mid Standard Eyes**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/eb3766aa-7724-446a-af53-e889286b70b1" alt="stnd1" width="200" height="200">
+  <img src="https://github.com/user-attachments/assets/09ccefe4-f85c-4598-b571-8e79b3883645" alt="stnd1" width="200" height="200">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f11972bb-c337-4fc7-b8d6-c8fa95eb9d62" alt="stnd1">
+  <img src="https://github.com/user-attachments/assets/f3a93fc7-4cc5-4dc2-a210-7d2c5fade99b" alt="stnd1">
 </p>
 
 **Upper Mid Standard Eyes**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/897193b2-113c-466d-98be-be5435bcdfc7" alt="stnd1" width="200" height="200">
+  <img src="https://github.com/user-attachments/assets/51dc74e5-b5f8-44c0-bcdf-8d3f4325a708" alt="stnd1" width="200" height="200">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/176518d1-07c5-4d9f-97e1-9bc8ec194876" alt="stnd1">
+  <img src="https://github.com/user-attachments/assets/73dd45f4-4509-4404-bcb8-2730946157b5" alt="stnd1">
 </p>
 
 **Top Standard Eyes**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9f2deaf8-0472-4480-aefa-ca91cb9a66b0" alt="stnd1" width="200" height="200">
+  <img src="https://github.com/user-attachments/assets/5f4eb4be-d325-4271-8033-d6ebfb4921a7" alt="stnd1" width="200" height="200">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/22b7f934-babd-43fb-b74a-1e8eea6cddb0" alt="stnd1">
+  <img src="https://github.com/user-attachments/assets/299c5338-3541-4610-ac92-9441a495aee2" alt="stnd1">
 </p>
 
 **Super Standard Eyes** ⭐ _New in 2.0_
 
-You’ll need to scroll further down in the skin image file to place the required pixels.
+> You’ll need to look further down in the skin.png to place the required pixels.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e927a06e-ff3f-48de-9be7-aad5b6601839" alt="stnd1" width="200" height="200">
+  <img src="https://github.com/user-attachments/assets/b2471bff-881b-430d-b3bf-1d86e31d3f1a" alt="stnd1" width="200" height="200">
 </p>
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f3d972b-9fb1-48a6-957a-26066cb67f69" alt="stnd1">
+  <img src="https://github.com/user-attachments/assets/1d0f61c4-cde7-414a-959a-5bdab68ce3b2" alt="stnd1">
 </p>
 
 
 
 # Derp Standard Eyes (2x1)
-# Far-set Eyes (2x1)
+
+**Bottom Derp Standard Eyes**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3642180e-151d-4b1e-a883-054e193aa588" alt="stnd1" width="200" height="200">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2431320c-9152-46cc-8a2d-6f9326abb9e1" alt="stnd1">
+</p>
+
+
+**Lower Mid Derp Standard Eyes**
+
+**Upper Mid Derp Standard Eyes**
+
+**Top Derp Standard Eyes**
+
+**Super Derp Standard Eyes** ⭐ _New in 2.0_
+
+> You’ll need to look further down in the skin.png to place the required pixels.
+
+# Far-set Eyes (2x1) 
+
+**Bottom Far-set Eyes** ⭐ _New in 2.0_
+
+**Lower Mid Far-set Eyes**
+
+**Upper Mid Far-set Eyes**
+
+**Top Far-set Eyes** ⭐ _New in 2.0_
+
+**Super Far-set Eyes** ⭐ _New in 2.0_
+
+> You’ll need to look further down in the skin.png to place the required pixels.
+
 # Derp Far-set Eyes (2x1)
+
+
+**Bottom Derp Far-set Eyes** ⭐ _New in 2.0_
+
+**Lower Mid Derp Far-set Eyes** ⭐ _New in 2.0_
+
+**Upper Mid Derp Far-set Eyes** ⭐ _New in 2.0_
+
+**Top Derp Far-set Eyes** ⭐ _New in 2.0_
+
+**Super Derp Far-set Eyes** ⭐ _New in 2.0_
+
+> You’ll need to look further down in the skin.png to place the required pixels.
