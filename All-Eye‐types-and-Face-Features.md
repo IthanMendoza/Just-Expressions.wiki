@@ -6,7 +6,9 @@ Features marked with a ⭐ are brand new in version 2.0. Those marked with a ⚠
 
 | ⚠️ Wide (3x1) | ⭐ Bold Wide (3x1) | Square Eyes (2x2) | Toon (2x3) |
 | :- | :- | :- | :- |
-|![wide](https://github.com/user-attachments/assets/ecc512b8-5a39-4bbe-a014-812010ca7ac7)|![bold wide](https://github.com/user-attachments/assets/7f63bbb5-92ca-421a-93ec-d63f9ab5380f)|![toon](https://github.com/user-attachments/assets/6a39142a-4947-4250-925c-e265c7e25b1c)|![square](https://github.com/user-attachments/assets/1766d3d7-1e53-4d2f-87da-6aa2b88684d6)|
+|![wide](https://github.com/user-attachments/assets/ecc512b8-5a39-4bbe-a014-812010ca7ac7)|![bold wide](https://github.com/user-attachments/assets/7f63bbb5-92ca-421a-93ec-d63f9ab5380f)|![square](https://github.com/user-attachments/assets/1766d3d7-1e53-4d2f-87da-6aa2b88684d6)|![toon](https://github.com/user-attachments/assets/6a39142a-4947-4250-925c-e265c7e25b1c)|
+
+
 
 | ⚠️ Dots (1x1) | ⚠️ Short (1x2) | ⚠️ Long (1x3) | ⭐ Curious (2x2) |
 | :- | :- | :- | :- |
