@@ -33,4 +33,8 @@ Click the highlighted words for quick definitions and extra help.
 
 Random stuff I need to have in hand while I make this wiki:
 * Grid HEX color: #273345
+* Red areas HEX color: #
+* Lighter red areas HEX color: #
+* Blue areas HEX color: #
+* Lighter blue areas HEX color: #
 * Text font used in the image guides: Trebuchet MS
