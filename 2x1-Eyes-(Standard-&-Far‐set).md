@@ -62,16 +62,44 @@
   <img src="https://github.com/user-attachments/assets/2431320c-9152-46cc-8a2d-6f9326abb9e1" alt="stnd1">
 </p>
 
-
 **Lower Mid Derp Standard Eyes**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c168fa9e-f2b3-45d7-96e1-95dfd99191ea" alt="stnd1" width="200" height="200">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f247e12a-1b5c-4cac-ba95-d55df491673d" alt="stnd1">
+</p>
 
 **Upper Mid Derp Standard Eyes**
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b1b1cf0c-4b02-4533-bbbb-86b4dd3f9fd4" alt="stnd1" width="200" height="200">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/35e2b280-7d60-4e2c-94d8-8a04ea92881f" alt="stnd1">
+</p>
+
 **Top Derp Standard Eyes**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5a4d2ecc-94fc-4999-b7b4-24e2bf866a4e" alt="stnd1" width="200" height="200">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b0586259-49f8-460b-a049-4b08399a4cbc" alt="stnd1">
+</p>
+
 
 **Super Derp Standard Eyes** ⭐ _New in 2.0_
 
 > You’ll need to look further down in the skin.png to place the required pixels.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7693f10d-604c-4649-b8f8-848ee2bc64a7" alt="stnd1" width="200" height="200">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d7d59da6-af7b-4ab7-b777-478d1e1530b6" alt="stnd1">
+</p>
 
 # Far-set Eyes (2x1) 
 
