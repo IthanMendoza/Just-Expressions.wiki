@@ -31,4 +31,6 @@ Click the highlighted words for quick definitions and extra help.
 ## Tutorial
 📺 You can watch all five steps demonstrated in the following video:
 
-
+Random Stuff While I make this wiki:
+* Grid HEX color: #273345
+* Text font used in the image guides: Trebuchet MS
