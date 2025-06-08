@@ -13,7 +13,7 @@ This wiki also applies to other resource packs that use the animated features in
 
 ⚠️ Note: You cannot combine this pack with other player animation packs via the in-game resource pack menu.
 
-👉 Want a quick overview of all animated eye-types and face features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/Home/_edit#).
+👉 Want a quick overview of all animated eye-types and face features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features).
 
 ## TLDR Setup Guide
 Click the highlighted words for quick definitions and extra help.
