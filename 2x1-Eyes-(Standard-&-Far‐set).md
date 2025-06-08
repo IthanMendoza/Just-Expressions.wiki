@@ -3,12 +3,11 @@
 
 **Bottom Standard Eyes**
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/748d0ea7-4650-4744-8e14-bb5b6ca4112d" alt="Imagen1">
-</p>
-
-
 **Lower Mid Standard Eyes**
+
+**Upper Mid Standard Eyes**
+
+**Top Standard Eyes**
 
 **Super Standard Eyes** ⭐ _New in 2.0_
 <p align="center">
