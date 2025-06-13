@@ -33,6 +33,8 @@ Click the highlighted words for quick definitions and extra help.
 📺 You can watch all five steps demonstrated in the following video:
 
 Random stuff I need to have in hand while I make this wiki:
+* Excel grid height: 18.75 (25 pixels)
+* Excel grid width: 2.86 (25 pixels)
 * Grid HEX color: #273345
 * Red areas HEX color: #841212
 * Lighter red areas HEX color: #9E1616
