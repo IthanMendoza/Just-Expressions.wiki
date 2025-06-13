@@ -40,4 +40,4 @@ Random stuff I need to have in hand while I make this wiki:
 * Lighter red areas HEX color: #9E1616
 * Blue areas HEX color: #322A70
 * Lighter blue areas HEX color: #40358F
-* Text font used in the image guides: Trebuchet MS
+* Text font used in the image guides: Bahnschrift SemiBold Condensed
