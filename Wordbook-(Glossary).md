@@ -1,18 +1,18 @@
-Skin Image File
+# Skin Image File (Skin .png)
 The skin image file is a .png file used by Minecraft to display the player’s skin texture.
-It’s a low-resolution image, typically 64×64 pixels, and follows a structured UV layout.
+It’s a low-resolution image, 64×64 pixels size, and follows a structured UV layout.
 This layout defines where each body part head, arms, legs, torso and their second layers like headwear (hat), jacket, sleeves, and pants get their texture in-game.
 
-> 🧍 The layout is slightly different between the default and slim player models, only in the arm area.
+> The layout is slightly different between the default and slim player models, only in the arm areas.
 
 # Low-Resolution Image
 
 If you open your skin file in basic image editors (like the built-in Windows Photo Viewer), the image will appear very small, and it will be difficult to edit accurately.
 
 That’s why it’s important to use a program designed to handle low-resolution textures.
-We recommend Blockbench, a free and user-friendly tool specifically made for editing Minecraft textures. It includes just the tools you need—nothing overwhelming.
+We recommend Blockbench, a free and user-friendly tool specifically made for editing Minecraft textures. It includes just the tools you need, nothing overwhelming.
 
-You can also use Photoshop if you’re familiar with it, but it’s not ideal for beginners or this specific type of editing.
+You can also use Photoshop if you’re familiar with it, but it’s not ideal for beginners for this specific type of editing.
 
 # Blockbench
 
@@ -29,21 +29,25 @@ Once inside Blockbench:
 2. Select your skin .png file to load it into the editor.
 3. You’re now ready to start editing and adding animated facial features.
 
-The Skin Layout
-
-The skin image file is structure in a layout that defines where the head, torso, arms, legs and their 2nd layer features get the textures.
-
-The image below shows a simplified representation of the layout, the red areas define the textures of the 1st layer skin textures and the blue ones for the 2nd layer skin textures. 
-
-You'll see in the images in the guides that necessary pixels to add the animated features are always near a red area. This is beacuse of as being a 1st layer part of the texture it will ALWAYS need a texture on it (Any transparent pixels in those areas result completely black pixels when the skin texture is loaded in-game)
-
-So use them as the reference of position to place the necessary pixels.
-
-
-The little orange and cyan areas are parts of the texture layout that are not used in the slim model of the player. Bear those ones in mind when making the editions to the skin image.
-
-
 ## Saving the final image
 Click the FIle tab and choose Export Model/Export Image
-It will now start downloading the edited skin texture .png
-This it the new image you'll need to Upload to the Minecraft website skin changer, Essential Mod skin changer, or your Launcher Skin changer.
+It will now start downloading the edited skin .png
+This is the new image you'll need to Upload to the Minecraft website skin changer, Essential Mod skin changer, or your Launcher Skin changer.
+
+# The Skin Layout
+
+The skin image file follows a specific layout that determines where the head, torso, arms, legs, and their second-layer elements (like hats, jackets, sleeves, and pants) are textured.
+
+The image below shows a simplified version of this layout:
+* 🔴 **Red areas** represent the **first-layer** skin textures.
+* 🔵 **Blue areas** represent the **second-layer** skin textures.
+
+In the guide images, you’ll notice that the pixels used for animated features are always placed near the 🔴 **Red (first-layer) areas**.
+This is because first-layer parts must always have a texture applied. If these areas contain transparent pixels, they will appear completely black in-game when the skin is rendered. 🔵 **Blue (second-layer) areas**, on the other hand, can have transparent pixels or might not be textured at all, so don't use them as reference points.
+
+Use the 🔴 **Red areas and the borders of the texture** as reference points when placing the necessary pixels for the animated features.
+
+The small 🟠 orange areas represent parts of the texture layout that are not used in the slim player model (The one with thinner arms). Keep these in mind when editing your skin image.
+
+
+
