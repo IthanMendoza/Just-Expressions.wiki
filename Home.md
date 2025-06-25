@@ -27,7 +27,7 @@ Click the highlighted words for quick definitions and extra help.
 > Editing your skin file involves adding extra pixels to specific areas. The exact placement of these pixels is explained in each corresponding guide.
 4. 📝 Follow the related guide to edit your skin .png with Blockbench or your chosen editor.
 > You can also use Photoshop, but Blockbench remains more intuitive and user-friendly for this purpose.
-5. 👌 Once all the edits are done replace your original skin .png with the new animated version (the edited one). 
+5. 💾 Once all the edits are done, save the changes and replace your original skin .png with the edited one. 
 > Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
 ## Tutorial
 📺 You can watch all five steps demonstrated in the following video:
