@@ -19,15 +19,15 @@ This wiki also applies to other resource packs that use the animated features in
 ## TLDR Setup Guide
 Click the highlighted words for quick definitions and extra help.
 
-1. 🖼️ Get the skin image file you want to enhance with animated facial features.
+1. 🖼️ Get the skin .png you want to enhance with animated facial features.
 > You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
-2. ✏️ Open an image editor that supports low-resolution editing. 
-> Blockbench is highly recommended and is available both as an online tool and a downloadable app.
+2. ✏️ Open an Image editor like Blockbench. 
+> Blockbench is highly recommended because it's easy to use and its available both as an online tool and a downloadable app.
 3. 🔍 Use this wiki to find guides for the eye types or facial features you want to animate.
 > Editing your skin file involves adding extra pixels to specific areas. The exact placement of these pixels is explained in each corresponding guide.
-4. 📝 Follow the related guide to edit your skin file with your chosen editor.
+4. 📝 Follow the related guide to edit your skin .png with Blockbench or your chosen editor.
 > You can also use Photoshop, but Blockbench remains more intuitive and user-friendly for this purpose.
-5. 👌 Replace your original skin file with the new animated version. 
+5. 👌 Once all the edits are done replace your original skin .png with the new animated version (the edited one). 
 > Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
 ## Tutorial
 📺 You can watch all five steps demonstrated in the following video:
