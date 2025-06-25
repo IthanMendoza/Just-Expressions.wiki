@@ -24,7 +24,7 @@ Click the highlighted words for quick definitions and extra help.
 2. ✏️ Open an Image editor like Blockbench. 
 > Blockbench is highly recommended because it's easy to use and its available both as an online tool and a downloadable app.
 3. 🔍 Use this wiki to find guides for the eye types or facial features you want to animate.
-> Editing your skin file involves adding extra pixels to specific areas. The exact placement of these pixels is explained in each corresponding guide.
+> Editing your skin file involves painting extra pixels to specific areas of the skin .png with Blockbench's brush tool. The exact placement of these pixels is explained in each corresponding guide.
 4. 📝 Follow the related guide to edit your skin .png with Blockbench or your chosen editor.
 > You can also use Photoshop, but Blockbench remains more intuitive and user-friendly for this purpose.
 5. 💾 Once all the edits are done, save the changes and replace your original skin .png with the edited one. 
