@@ -4,7 +4,7 @@ Features marked with a ⭐ are brand new in version 2.0. Those marked with a ⚠
 | :- | :- | :- | :- |
 |![standard](https://github.com/user-attachments/assets/325c2e2c-c2e4-47e5-961b-bec2b1992e38)|![derp standard](https://github.com/user-attachments/assets/f2d7ee04-9816-45ab-a4f2-90e20ae1f6df)|![farset](https://github.com/user-attachments/assets/370c79fe-3dc3-468d-917b-824bb1f781db)|![derp farset](https://github.com/user-attachments/assets/c4e15546-f1e0-4f75-af70-45f298725a4c)|
 
-| ⚠️ Wide (3x1) | ⭐ Bold Wide (3x1) | Square Eyes (2x2) | Toon (2x3) |
+| ⚠️ Wide (3x1) | ⭐ Bold Wide (3x1) | Square Eyes (2x2) | ⚠️ Toon (2x3) |
 | :- | :- | :- | :- |
 |![wide](https://github.com/user-attachments/assets/ecc512b8-5a39-4bbe-a014-812010ca7ac7)|![bold wide](https://github.com/user-attachments/assets/7f63bbb5-92ca-421a-93ec-d63f9ab5380f)|![square](https://github.com/user-attachments/assets/1766d3d7-1e53-4d2f-87da-6aa2b88684d6)|![toon](https://github.com/user-attachments/assets/6a39142a-4947-4250-925c-e265c7e25b1c)|
 
