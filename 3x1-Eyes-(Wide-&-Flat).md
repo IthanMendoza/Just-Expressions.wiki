@@ -11,14 +11,14 @@
 **Super Wide Eyes** ⭐ _New in 2.0_
 
 
-# Bolder Wide Eyes (3x1)
+# Flat Wide Eyes (3x1)
 
-**Bottom Bold Wide Eyes** ⭐ _New in 2.0_
+**Bottom Flat Wide Eyes** ⭐ _New in 2.0_
 
-**Lower Mid Bold Wide Eyes** ⭐ _New in 2.0_
+**Lower Mid Flat Wide Eyes** ⭐ _New in 2.0_
 
-**Upper Mid Bold Wide Eyes** ⭐ _New in 2.0_
+**Upper Mid Flat Wide Eyes** ⭐ _New in 2.0_
 
-**Top Bold Wide Eyes** ⭐ _New in 2.0_
+**Top Flat Wide Eyes** ⭐ _New in 2.0_
 
 **Super Bold Wide Eyes** ⭐ _New in 2.0_
