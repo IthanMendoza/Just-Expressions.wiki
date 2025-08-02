@@ -1,9 +1,9 @@
 # JUST EXPRESSIONS 2.0
 This wiki also applies to other resource packs that use the animated features included in this pack, such as [Fresh Moves](https://www.curseforge.com/minecraft/texture-packs/fresh-moves) and [Detailed Animations](https://www.curseforge.com/minecraft/texture-packs/detailed-animations) (the version that integrates with Just Expressions).
 
-[Just Expressions](https://www.curseforge.com/minecraft/texture-packs/just-expressions) is a resource pack that adds enhanced facial animations to the player model, inspired by the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) pack created by FreshLX.
+[Just Expressions](https://www.curseforge.com/minecraft/texture-packs/just-expressions) is a resource pack that adds enhanced facial animations to the player model, inspired and built upon the assets of the [Fresh Animations](https://www.curseforge.com/minecraft/texture-packs/fresh-animations) pack created by FreshLX.
 
-> **The pack has undergone a big rework in its 2.0 version so expect changes in the way you add animated features to your current skin image file**
+> **The pack has undergone a big rework in its 2.0 version so expect changes in the way you animate your skin.**
 
 ## What You'll Find in This Wiki
 * Step-by-step guides for animating all supported facial features (check the index to navigate). ➡️
