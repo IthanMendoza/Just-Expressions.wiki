@@ -25,8 +25,8 @@ Click the highlighted words for quick definitions and extra help.
 > Blockbench is highly recommended because it's easy to use and its available both as an online tool and a downloadable app.
 3. 🔍 Use this wiki to find the guide for the eye type or facial feature you want to animate.
 > Editing your skin file involves painting extra pixels to specific areas of the skin .png with Blockbench's brush tool. The exact placement of these pixels is explained in each corresponding guide.
-4. 📝 Follow the related guide to edit your skin .png with Blockbench or your chosen editor.
-> You can also use Photoshop, but Blockbench is still more intuitive and user-friendly.
+4. 📝 Follow the related guide to edit your skin.
+> You can also use Photoshop, but Blockbench is more intuitive and user-friendly.
 5. 💾 Once all the edits are done, save the changes and replace your original skin .png with the edited one. 
 > Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
 ## Tutorial
