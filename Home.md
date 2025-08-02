@@ -14,19 +14,19 @@ This wiki also applies to other resource packs that use the animated features in
 
 ⚠️ Note: You cannot combine this pack with other player animation packs via the in-game resource pack menu.
 
-👉 Want a quick overview of all animated eye-types and face features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features).
+👉 If you want a quick overview of all the animated eye-types and face features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features).
 
 ## TLDR Setup Guide
 Click the highlighted words for quick definitions and extra help.
 
-1. 🖼️ Get the skin .png you want to enhance with animated facial features.
+1. 🖼️ Get the skin .png you want to animate.
 > You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
 2. ✏️ Open an Image editor like Blockbench. 
 > Blockbench is highly recommended because it's easy to use and its available both as an online tool and a downloadable app.
-3. 🔍 Use this wiki to find guides for the eye types or facial features you want to animate.
+3. 🔍 Use this wiki to find the guide for the eye type or facial feature you want to animate.
 > Editing your skin file involves painting extra pixels to specific areas of the skin .png with Blockbench's brush tool. The exact placement of these pixels is explained in each corresponding guide.
 4. 📝 Follow the related guide to edit your skin .png with Blockbench or your chosen editor.
-> You can also use Photoshop, but Blockbench remains more intuitive and user-friendly for this purpose.
+> You can also use Photoshop, but Blockbench is still more intuitive and user-friendly.
 5. 💾 Once all the edits are done, save the changes and replace your original skin .png with the edited one. 
 > Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
 ## Tutorial
