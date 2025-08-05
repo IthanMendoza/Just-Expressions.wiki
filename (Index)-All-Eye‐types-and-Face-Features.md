@@ -1,6 +1,6 @@
 # All eye-types 
 Features marked with a ⭐ are brand new in version 2.0. Those marked with a ⚠️ have been reworked, so you'll need to reapply them to your skin using the corresponding guide.
-| Standard (2x1) | ⚠️ Derp Standard (2x1) | ⭐ Far-set (2x1) | ⭐ Derp Far-set (2x1) |
+| Standard (2x1) | ⚠️ Derp (2x1) | ⭐ Far-set (2x1) | ⭐ Far-set Derp (2x1) |
 | :- | :- | :- | :- |
 |![standard](https://github.com/user-attachments/assets/325c2e2c-c2e4-47e5-961b-bec2b1992e38)|![derp standard](https://github.com/user-attachments/assets/f2d7ee04-9816-45ab-a4f2-90e20ae1f6df)|![farset](https://github.com/user-attachments/assets/370c79fe-3dc3-468d-917b-824bb1f781db)|![derp farset](https://github.com/user-attachments/assets/c4e15546-f1e0-4f75-af70-45f298725a4c)|
 
