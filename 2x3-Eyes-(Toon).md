@@ -1,3 +1,5 @@
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+
 # Toon Eyes (2x3)
 
 **Bottom Toon Eyes**
