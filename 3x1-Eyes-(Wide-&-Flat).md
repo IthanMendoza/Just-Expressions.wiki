@@ -1,3 +1,5 @@
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+
 # Wide Eyes (3x1)
 
 **Bottom Wide Eyes** ⭐ _New in 2.0_
@@ -46,9 +48,11 @@
 </p>
 
 
-# Flat Wide Eyes (3x1)
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
 
-**Bottom Flat Wide Eyes** ⭐ _New in 2.0_
+# Flat Eyes (3x1)
+
+**Bottom Flat Eyes** ⭐ _New in 2.0_
 
 <p align="center">
   <img alt="flat1_F" src="https://github.com/user-attachments/assets/82f0a0b7-8bcc-470e-94d0-2f60700b62ff" width="200" height="200">
@@ -57,7 +61,7 @@
   <img alt="flat1_G" src="https://github.com/user-attachments/assets/8c60654e-01e2-4778-a897-65ec699e78b2">
 </p>
 
-**Lower Mid Flat Wide Eyes** ⭐ _New in 2.0_
+**Lower Mid Flat Eyes** ⭐ _New in 2.0_
 
 <p align="center">
   <img alt="flat2_F" src="https://github.com/user-attachments/assets/493e2d33-4615-4a8c-9b6e-e43d8a272074" width="200" height="200">
@@ -66,7 +70,7 @@
   <img alt="flat2_G" src="https://github.com/user-attachments/assets/0a065fe6-415e-4e94-9bcb-c5b09d4db179">
 </p>
 
-**Upper Mid Flat Wide Eyes** ⭐ _New in 2.0_
+**Upper Mid Flat Eyes** ⭐ _New in 2.0_
 
 <p align="center">
   <img alt="flat3_F" src="https://github.com/user-attachments/assets/d4dc67df-ac13-4210-b020-a6b35472af40" width="200" height="200">
@@ -75,7 +79,7 @@
   <img alt="flat3_G" src="https://github.com/user-attachments/assets/4f3f8e00-08e2-4692-9d8e-a7c90dffa205">
 </p>
 
-**Top Flat Wide Eyes** ⭐ _New in 2.0_
+**Top Flat Eyes** ⭐ _New in 2.0_
 
 <p align="center">
   <img alt="flat4_F" src="https://github.com/user-attachments/assets/6d7caa2e-4450-468c-a22d-b5bfa432c357" width="200" height="200">
@@ -84,7 +88,7 @@
   <img alt="flat4_G" src="https://github.com/user-attachments/assets/ac51ca57-3377-4b6f-93ed-7f80554c922e">
 </p>
 
-**Super Bold Wide Eyes** ⭐ _New in 2.0_
+**Super Flat Eyes** ⭐ _New in 2.0_
 
 <p align="center">
   <img alt="flat5_F" src="https://github.com/user-attachments/assets/7f07fc9f-1dbc-4261-a6c3-a5357ff056ac" width="200" height="200">
