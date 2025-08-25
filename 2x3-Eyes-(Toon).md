@@ -1,7 +1,5 @@
 # Toon Eyes (2x3)
 
-# Toon Eyes (2x2)
-
 **Bottom Toon Eyes**
 
 <p align="center">
