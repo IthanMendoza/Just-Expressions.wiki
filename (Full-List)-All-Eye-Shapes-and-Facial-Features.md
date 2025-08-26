@@ -1,5 +1,5 @@
 # All Eye Shapes
-Those shapes marked with a **⭐ are brand new in version 2.0**. Those marked with a **🟥 have been reworked**, so you'll need to reapply them to your skin using the corresponding guide. So... yeah, almost everything has changed. When I talk about a “Heavy Rework,” I really mean it.
+Those shapes marked with a **⭐ are brand new in version 2.0**. Those marked with a **🟥 have been reworked**, so you'll need to reapply them to your skin using the corresponding guide. So... yeah, almost everything has changed. When I talked about a **“Heavy Rework”**, I really meant it.
 
 <div align="center">
 
@@ -27,7 +27,7 @@ Those shapes marked with a **⭐ are brand new in version 2.0**. Those marked wi
 
 
 # All Facial Features
-Those features marked with a ⭐ are brand new in version 2.0. Those marked with a 🟥 have been reworked, so you'll need to reapply them to your skin using the corresponding guide. Some of these features can be configured (Like enabling/disabling thin eyebrows or thin eyelashes).
+Those features marked with a ⭐ are brand new in version 2.0. Those marked with a 🟥 have been reworked, so you'll need to reapply them to your skin using the corresponding guide. **Some of these features can be configured (Like enabling/disabling thin eyebrows or thin eyelashes).**
 
 <div align="center">
 
