@@ -57,6 +57,30 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="eyebrows5_G" src="https://github.com/user-attachments/assets/1f7a1748-7ddf-4d00-84c5-09cbd47de7d1">
 </p>
 
+# Examples of skin PNG modification
+
+## Example 1
+
+To make shorter eyebrows for some eye shapes, you'll just need to paint some of the pixels.
+
+<p align="center">
+  <img alt="eyebrowsA_F" src="https://github.com/user-attachments/assets/99cda3b8-5343-45ef-9174-1dc87292899b" width="200" height="200">
+</p>
+<p align="center">
+  <img alt="eyebrowsA_G" src="https://github.com/user-attachments/assets/78fea1ef-4878-4e20-8612-0ac5c2f5ef2f">
+</p>
+
+## Example 2
+
+To make shorter eyebrows for far-set eye shapes, you'll just need to paint some of the pixels.
+
+<p align="center">
+  <img alt="eyebrowsB_F" src="https://github.com/user-attachments/assets/748cdf79-101c-4cfe-bbdc-614063883523" width="200" height="200">
+</p>
+<p align="center">
+  <img alt="eyebrowsB_G" src="https://github.com/user-attachments/assets/301cda77-5614-4b9b-97f1-a47596c2ea9e">
+</p>
+
 # Eyebrows in the 2nd-Layer
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
