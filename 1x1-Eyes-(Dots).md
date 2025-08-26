@@ -1,8 +1,18 @@
-To animate this eye type you must also add the Universal Mask to the skin. To see how to click here.
+# Dots Eyes
+
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
+
+To animate this eye shape, you **MUST** also add a **Universal Mask 🟨** to the skin. To see how, [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
 
 <p align="center">
   <img alt="dots_M" src="https://github.com/user-attachments/assets/866862df-4fa2-430f-aedb-1eafe99eb81c" >
 </p>
+
+***
+
+## Close-set Dots Eyes 
+
+You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="dots11_F" src="https://github.com/user-attachments/assets/79683aec-c6c4-42ee-b183-e630e8b5da59" width="200" height="200">
@@ -16,6 +26,10 @@ To animate this eye type you must also add the Universal Mask to the skin. To se
 <p align="center">
   <img alt="dots1_G" src="https://github.com/user-attachments/assets/c03cb9be-ee0b-4bb7-9983-82d429fb3c98">
 </p>
+
+## Far-set Dots Eyes 
+
+You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="dots21_F" src="https://github.com/user-attachments/assets/1980cad1-a172-4d4d-b978-d13fcb419dae" width="200" height="200">
