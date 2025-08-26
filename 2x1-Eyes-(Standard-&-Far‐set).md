@@ -158,9 +158,9 @@
 
 # Derp Far-set Eyes (2x1)
 
-⭐ _New eye shape, added in version 2.0__
-
 👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+
+❇️ **_New eye shape, added in version 2.0_**
 
 ## Bottom Derp Far-set Eyes
 
