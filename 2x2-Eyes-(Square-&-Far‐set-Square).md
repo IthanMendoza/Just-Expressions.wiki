@@ -42,17 +42,24 @@
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
 
-❇️ _New eye shape, added in version 2.0_
+❇️ **_New eye shape, added in version 2.0_**. 
 
-To place the required pixels you'll need to look in this area in the skin .png
+
+Only available in this vertical position, and it also extends to the lateral sides of the head.
+
+To place the required pixels, you'll need to check this area in the skin PNG. If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn about the skin PNG Layout here.
+
 <p align="center">
   <img alt="farsetsquare_M" src="https://github.com/user-attachments/assets/0f14bcc2-2de1-4d24-893f-81cb83ebb335">
 </p>
+
+***
+
 <p align="center">
   <img alt="farsetsquare1_F" src="https://github.com/user-attachments/assets/69efc109-58e0-4429-b9c9-9497c0d09e25" width="200" height="200">
 </p>
 
-<strong style="color:magenta;">The magenta areas</strong> are pixels that only exist in the wide player model (the one that has 4-pixel-wide arms). In the slim player model those magenta areas will appear transparent, so bear that in mind while editing your skin.
+**The Magenta areas 🟪** are pixels that only exist in the wide player model (the one with 4-pixel-wide arms). In the slim player model, those **Magenta areas 🟪** will appear transparent, so keep that in mind while editing your skin.
 
 <p align="center">
   <img alt="farsetsquare1_G" src="https://github.com/user-attachments/assets/9494b5ae-deaf-422f-b3bc-be3364941b43">
