@@ -34,13 +34,9 @@ Those shapes marked with a ⭐ are brand new in version 2.0. Those marked with a
 |--------------|
 | <img src="https://github.com/user-attachments/assets/87aeb1d8-8b72-4d5b-a248-38612a0096c4" width="200" height="200"> <img src="https://github.com/user-attachments/assets/c68486f0-2a2d-4ee9-991e-4363c7ca2865" width="200" height="200"> <img src="https://github.com/user-attachments/assets/bed47c30-b302-4f55-b7f1-7bc7fd3d777b" width="200" height="200"> |
 
-| **2nd Layer Eyebrows** 🟥 |
-|-------------------------------|
-| <img src="https://github.com/user-attachments/assets/eb27697c-c4ec-4295-8a49-b443f9d082ec" width="200" height="200"> |
-
-| **Eyelashes (For 2x1 and 2x2 eyes)** 🟥 |
-|---------------|
-| <img src="https://github.com/user-attachments/assets/2b3cadc4-6842-4ecd-8c8f-4024cfd92269" width="200" height="200"> <img src="https://github.com/user-attachments/assets/39b81d1b-ff5b-4414-a839-cb09cdaf80a0" width="200" height="200"> |
+| **2nd Layer Eyebrows** 🟥 | **Eyelashes (For 2x1 and 2x2 eyes)** 🟥 |
+|-------------------------------| ---------------|
+| <img src="https://github.com/user-attachments/assets/eb27697c-c4ec-4295-8a49-b443f9d082ec" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/2b3cadc4-6842-4ecd-8c8f-4024cfd92269" width="200" height="200"> <img src="https://github.com/user-attachments/assets/39b81d1b-ff5b-4414-a839-cb09cdaf80a0" width="200" height="200"> |
 
 | **Mouths (Can be up to 4x1 long)** ⭐ |
 |------------|
