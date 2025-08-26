@@ -26,7 +26,8 @@ Those shapes marked with a ⭐ are brand new in version 2.0. Those marked with a
 </div>
 
 
-# All Other Facial Features
+# All Facial Features
+Those features marked with a ⭐ are brand new in version 2.0. Those marked with a 🟥 have been reworked, so you'll need to reapply them to your skin using the corresponding guide. Some of these features can be configured (Like enabling/disabling thin eyebrows or thin eyelashes).
 
 <div align="center">
 
