@@ -39,7 +39,9 @@
   <img alt="standard4_G" src="https://github.com/user-attachments/assets/54d5ddc2-d540-4676-8189-a29246ac75e3">
 </p>
 
-## **Super-Top Standard Eyes** ⭐ _New in 2.0_
+## **Super-Top Standard Eyes** 
+
+⭐ _New vertical offset, added in version 2.0_
 
 <p align="center">
   <img alt="standard5_F" src="https://github.com/user-attachments/assets/c30e81a3-fcd0-4116-80e8-169a83f7c309" width="200" height="200">
