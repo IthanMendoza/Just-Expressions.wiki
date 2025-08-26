@@ -38,12 +38,11 @@
   <img alt="square4_G" src="https://github.com/user-attachments/assets/306b6454-61dd-403f-89f4-92647ce10551">
 </p>
 
-
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
-
 # Far-set Square Eyes (2x2)
 
-⭐ New in the 2.0 version. Only available in 1 vertical offset.
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
+
+❇️ _New eye shape, added in version 2.0_
 
 To place the required pixels you'll need to look in this area in the skin .png
 <p align="center">
@@ -53,7 +52,8 @@ To place the required pixels you'll need to look in this area in the skin .png
   <img alt="farsetsquare1_F" src="https://github.com/user-attachments/assets/69efc109-58e0-4429-b9c9-9497c0d09e25" width="200" height="200">
 </p>
 
-The magenta areas are pixels that only exist in the wide player model (The one that has 4 pixels wide arms). In the slim player model those magenta areas will appear transparent so bear that one in mind while editing your skin.
+<strong style="color:magenta;">The magenta areas</strong> are pixels that only exist in the wide player model (the one that has 4-pixel-wide arms). In the slim player model those magenta areas will appear transparent, so bear that in mind while editing your skin.
+
 <p align="center">
   <img alt="farsetsquare1_G" src="https://github.com/user-attachments/assets/9494b5ae-deaf-422f-b3bc-be3364941b43">
 </p>
