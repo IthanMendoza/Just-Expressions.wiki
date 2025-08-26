@@ -10,6 +10,8 @@ To animate this eye shape, you **MUST** also add a **Universal Mask 🟨** to th
 
 ## Close-set Short Eyes
 
+You only need to paint the pixels for the eye set you want to use.
+
 <p align="center">
   <img alt="short11_F" src="https://github.com/user-attachments/assets/6c621fae-834d-41e2-b047-27ade4c62a10" width="200" height="200">
   <img alt="short12_F" src="https://github.com/user-attachments/assets/ecd31045-b898-471a-9fc7-bcb2bf5c9396" width="200" height="200">
@@ -23,6 +25,8 @@ To animate this eye shape, you **MUST** also add a **Universal Mask 🟨** to th
 </p>
 
 ## Far-set Short Eyes
+
+You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="short21_F" src="https://github.com/user-attachments/assets/1be4da3c-b508-45aa-a3e4-8139be3ea0e3" width="200" height="200">
