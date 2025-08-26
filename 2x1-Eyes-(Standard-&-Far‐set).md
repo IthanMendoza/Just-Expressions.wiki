@@ -116,7 +116,7 @@
   <img alt="farset1_G" src="https://github.com/user-attachments/assets/a15de03b-a809-4d57-885d-258be51fe115">
 </p>
 
-**Lower Mid Far-set Eyes**
+## Lower Mid Far-set Eyes
 
 <p align="center">
   <img alt="farset2_F" src="https://github.com/user-attachments/assets/bf09cd85-988f-4939-a272-3b7ece0b03c6" width="200" height="200">
