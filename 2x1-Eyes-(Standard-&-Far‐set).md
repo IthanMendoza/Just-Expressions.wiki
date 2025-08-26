@@ -1,8 +1,9 @@
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
 
 # Standard Eyes (2x1)
 
-## **Bottom Standard Eyes**
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
+
+### **Bottom Standard Eyes**
 
 <p align="center">
   <img alt="standard1_F" src="https://github.com/user-attachments/assets/fb98ebd8-a2e4-42cc-b3c7-a4472bacf9c0" width="200" height="200">
@@ -47,9 +48,9 @@
   <img alt="standard5_G" src="https://github.com/user-attachments/assets/016df5e0-696d-4122-a136-ff7af3d39e21">
 </p>
 
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
-
 # Derp Standard Eyes (2x1)
+
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
 
 **Bottom Derp Standard Eyes**
 
@@ -96,9 +97,9 @@
   <img alt="derp5_G" src="https://github.com/user-attachments/assets/2f379adf-d0f0-491d-bfd8-936e89dae6b2">
 </p>
 
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
-
 # Far-set Eyes (2x1)
+
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
 
 **Bottom Far-set Eyes** ⭐ _New in 2.0_
 
@@ -145,9 +146,9 @@
   <img alt="farset5_G" src="https://github.com/user-attachments/assets/449c5a11-0a84-4703-902e-0539da890466">
 </p>
 
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
-
 # Derp Far-set Eyes (2x1)
+
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
 
 **Bottom Derp Far-set Eyes** ⭐ _New in 2.0_
 
