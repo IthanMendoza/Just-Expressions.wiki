@@ -11,7 +11,7 @@
   <img alt="toon1_G" src="https://github.com/user-attachments/assets/0b308e1a-e978-4594-a3d5-3a8d6af3cb6c">
 </p>
 
-## Mid Toon Eyes
+## Mid Toon Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -22,7 +22,7 @@
   <img alt="toon2_G" src="https://github.com/user-attachments/assets/7fb7a990-10e8-4daa-a16b-1d0422d6c46f">
 </p>
 
-## Top Toon Eyes
+## Top Toon Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
