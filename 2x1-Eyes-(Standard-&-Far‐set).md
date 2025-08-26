@@ -3,7 +3,7 @@
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
 
-### **Bottom Standard Eyes**
+## Bottom Standard Eyes
 
 <p align="center">
   <img alt="standard1_F" src="https://github.com/user-attachments/assets/fb98ebd8-a2e4-42cc-b3c7-a4472bacf9c0" width="200" height="200">
@@ -12,7 +12,7 @@
   <img alt="standard1_G" src="https://github.com/user-attachments/assets/d1b5a166-7676-4808-989f-f6de13ecfa73">
 </p>
 
-**Lower Mid Standard Eyes**
+## Lower-Mid Standard Eyes
 
 <p align="center">
   <img alt="standard2_F" src="https://github.com/user-attachments/assets/98a3952f-e401-4623-a275-b1c6ea3aa4de" width="200" height="200">
@@ -21,7 +21,7 @@
   <img alt="standard2_G" src="https://github.com/user-attachments/assets/302fdca7-8311-4497-b312-b2504924d515">
 </p>
 
-**Upper Mid Standard Eyes**
+## Upper-Mid Standard Eyes
 
 <p align="center">
   <img alt="standard3_F" src="https://github.com/user-attachments/assets/40169d02-4b54-4a73-8d8f-940cd8f17963" width="200" height="200">
@@ -30,7 +30,7 @@
   <img alt="standard3_G" src="https://github.com/user-attachments/assets/8790ddc4-b707-4920-aef1-aac0ff881417">
 </p>
 
-**Top Standard Eyes**
+## Top Standard Eyes
 
 <p align="center">
   <img alt="standard4_F" src="https://github.com/user-attachments/assets/7551270d-37ff-4be8-825a-4b29a6e01397" width="200" height="200">
@@ -39,7 +39,7 @@
   <img alt="standard4_G" src="https://github.com/user-attachments/assets/54d5ddc2-d540-4676-8189-a29246ac75e3">
 </p>
 
-**Super Standard Eyes** ⭐ _New in 2.0_
+## **Super-Top Standard Eyes** ⭐ _New in 2.0_
 
 <p align="center">
   <img alt="standard5_F" src="https://github.com/user-attachments/assets/c30e81a3-fcd0-4116-80e8-169a83f7c309" width="200" height="200">
