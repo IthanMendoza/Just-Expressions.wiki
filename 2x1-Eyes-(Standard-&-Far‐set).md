@@ -1,7 +1,7 @@
 
 # Standard Eyes (2x1)
 
-👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 ## Bottom Standard Eyes
 
@@ -39,7 +39,7 @@
   <img alt="standard4_G" src="https://github.com/user-attachments/assets/54d5ddc2-d540-4676-8189-a29246ac75e3">
 </p>
 
-## Super-Top Standard Eyes
+## Super-Top Standard Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -52,7 +52,7 @@
 
 # Derp Standard Eyes (2x1)
 
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 ## Bottom Derp Standard Eyes
 
@@ -90,7 +90,7 @@
   <img alt="derp4_G" src="https://github.com/user-attachments/assets/8b1a59c8-b540-4c9b-9ee5-49efad5127e2">
 </p>
 
-## Super Derp Standard Eyes
+## Super Derp Standard Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -103,9 +103,9 @@
 
 # Far-set Eyes (2x1)
 
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
-## Bottom Far-set Eyes
+## Bottom Far-set Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -134,7 +134,7 @@
   <img alt="farset3_G" src="https://github.com/user-attachments/assets/05740da5-e798-4b07-ad36-798630ac5902">
 </p>
 
-## Top Far-set Eyes
+## Top Far-set Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -158,11 +158,11 @@
 
 # Derp Far-set Eyes (2x1)
 
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-## Bottom Derp Far-set Eyes
+## Bottom Derp Far-set Eyes ❇️
 
 <p align="center">
   <img alt="farsetderp1_F" src="https://github.com/user-attachments/assets/dbd2ce88-d16b-4eaa-b524-88c60d662814" width="200" height="200">
@@ -171,7 +171,7 @@
   <img alt="farsetderp1_G" src="https://github.com/user-attachments/assets/0d935e88-b2c5-4856-b85d-c194b83f336d">
 </p>
 
-## Lower Mid Derp Far-set Eyes
+## Lower Mid Derp Far-set Eyes ❇️
 
 <p align="center">
   <img alt="farsetderp2_F" src="https://github.com/user-attachments/assets/1fc15e37-e14c-4cc6-8c97-746e22374f9e" width="200" height="200">
@@ -180,7 +180,7 @@
   <img alt="farsetderp2_G" src="https://github.com/user-attachments/assets/2ce2a80c-e920-4a1b-a767-b337b94abef2">
 </p>
 
-## Upper Mid Derp Far-set Eyes
+## Upper Mid Derp Far-set Eyes ❇️
 
 <p align="center">
   <img alt="farsetderp3_F" src="https://github.com/user-attachments/assets/602c7282-80a9-4528-bab9-99fb6a9b36fd" width="200" height="200">
@@ -189,8 +189,8 @@
   <img alt="farsetderp3_G" src="https://github.com/user-attachments/assets/d1aa30b5-771f-4e6b-b6ea-bc470ccbebca">
 </p>
 
-## Top Derp Far-set Eyes
-
+## Top Derp Far-set Eyes ❇️
+ 
 <p align="center">
   <img alt="farsetderp4_F" src="https://github.com/user-attachments/assets/78190a0c-446a-4782-b3ba-7f5777bc193b" width="200" height="200">
 </p>
@@ -198,7 +198,7 @@
   <img alt="farsetderp4_G" src="https://github.com/user-attachments/assets/8cf9bc94-820b-4b23-a524-d474e239dc55">
 </p>
 
-## Super-Top Derp Far-set Eyes
+## Super-Top Derp Far-set Eyes ❇️
 
 <p align="center">
   <img alt="farsetderp5_F" src="https://github.com/user-attachments/assets/4e93fc4f-759c-4a51-aa58-56211deb7501" width="200" height="200">
