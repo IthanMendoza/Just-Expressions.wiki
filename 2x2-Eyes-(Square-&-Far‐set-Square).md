@@ -47,7 +47,7 @@
 
 Only available in this vertical position, and it also extends to the lateral sides of the head.
 
-To place the required pixels, you'll need to check this area in the skin PNG. If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, to learn more about the skin PNG Layout [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, you'll need to check this area in the skin PNG. If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
 
 <p align="center">
   <img alt="farsetsquare_M" src="https://github.com/user-attachments/assets/0f14bcc2-2de1-4d24-893f-81cb83ebb335">
