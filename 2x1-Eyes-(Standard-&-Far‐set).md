@@ -145,7 +145,7 @@
   <img alt="farset4_G" src="https://github.com/user-attachments/assets/f353dbaf-ca44-4899-80e9-4c53756d021b">
 </p>
 
-## Super-top Far-set Eyes
+## Super-top Far-set Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
