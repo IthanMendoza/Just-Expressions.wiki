@@ -12,8 +12,6 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 
 ## Close-set Dots Eyes 
 
-You only need to paint the pixels for the eye set you want to use.
-
 <p align="center">
   <img alt="dots11_F" src="https://github.com/user-attachments/assets/79683aec-c6c4-42ee-b183-e630e8b5da59" width="200" height="200">
   <img alt="dots12_F" src="https://github.com/user-attachments/assets/4a116271-2960-4288-b34a-573210690cd8" width="200" height="200">
@@ -23,13 +21,13 @@ You only need to paint the pixels for the eye set you want to use.
   <img alt="dots16_F" src="https://github.com/user-attachments/assets/4ee80072-de61-483b-8f81-c0131c2aa22e" width="200" height="200">
 </p>
 
+You only need to paint the pixels for the eye set you want to use.
+
 <p align="center">
   <img alt="dots1_G" src="https://github.com/user-attachments/assets/c03cb9be-ee0b-4bb7-9983-82d429fb3c98">
 </p>
 
 ## Far-set Dots Eyes 
-
-You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="dots21_F" src="https://github.com/user-attachments/assets/1980cad1-a172-4d4d-b978-d13fcb419dae" width="200" height="200">
@@ -39,6 +37,8 @@ You only need to paint the pixels for the eye set you want to use.
   <img alt="dots25_F" src="https://github.com/user-attachments/assets/abd0974f-1efb-478a-b9e7-d803bf2430a7" width="200" height="200">
   <img alt="dots26_F" src="https://github.com/user-attachments/assets/2556afdf-1c4e-407d-81a5-7baad2f54ca8" width="200" height="200">
 </p>
+
+You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="dots2_G" src="https://github.com/user-attachments/assets/42022bdb-43c9-4216-8e6d-ee9d7ff3edb1">
