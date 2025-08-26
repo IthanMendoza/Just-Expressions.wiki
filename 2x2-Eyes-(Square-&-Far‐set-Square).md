@@ -59,7 +59,7 @@ To place the required pixels, you'll need to check this area in the skin PNG. If
   <img alt="farsetsquare1_F" src="https://github.com/user-attachments/assets/69efc109-58e0-4429-b9c9-9497c0d09e25" width="200" height="200">
 </p>
 
-**The Magenta areas 🟪** are pixels that only exist in the wide player model (the one with 4-pixel-wide arms). In the slim player model, those **Magenta areas 🟪** will appear transparent, so keep that in mind while editing your skin.
+**The Magenta areas 🟪** are pixels that only exist in the **Wide Player Model** (the one with 4-pixel-wide arms). In the **Slim Player Model** (the one with 3-pixel-wide arms), those **Magenta areas 🟪** will appear transparent, so keep that in mind while editing your skin.
 
 <p align="center">
   <img alt="farsetsquare1_G" src="https://github.com/user-attachments/assets/9494b5ae-deaf-422f-b3bc-be3364941b43">
