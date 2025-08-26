@@ -156,13 +156,13 @@
   <img alt="farset5_G" src="https://github.com/user-attachments/assets/449c5a11-0a84-4703-902e-0539da890466">
 </p>
 
-# Derp Far-set Eyes (2x1)
+# Derp Far-set Eyes (2x1) ❇️
 
 👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-## Bottom Derp Far-set Eyes ❇️
+## Bottom Derp Far-set Eyes
 
 <p align="center">
   <img alt="farsetderp1_F" src="https://github.com/user-attachments/assets/dbd2ce88-d16b-4eaa-b524-88c60d662814" width="200" height="200">
@@ -171,7 +171,7 @@
   <img alt="farsetderp1_G" src="https://github.com/user-attachments/assets/0d935e88-b2c5-4856-b85d-c194b83f336d">
 </p>
 
-## Lower Mid Derp Far-set Eyes ❇️
+## Lower Mid Derp Far-set Eyes
 
 <p align="center">
   <img alt="farsetderp2_F" src="https://github.com/user-attachments/assets/1fc15e37-e14c-4cc6-8c97-746e22374f9e" width="200" height="200">
@@ -180,7 +180,7 @@
   <img alt="farsetderp2_G" src="https://github.com/user-attachments/assets/2ce2a80c-e920-4a1b-a767-b337b94abef2">
 </p>
 
-## Upper Mid Derp Far-set Eyes ❇️
+## Upper Mid Derp Far-set Eyes
 
 <p align="center">
   <img alt="farsetderp3_F" src="https://github.com/user-attachments/assets/602c7282-80a9-4528-bab9-99fb6a9b36fd" width="200" height="200">
@@ -189,7 +189,7 @@
   <img alt="farsetderp3_G" src="https://github.com/user-attachments/assets/d1aa30b5-771f-4e6b-b6ea-bc470ccbebca">
 </p>
 
-## Top Derp Far-set Eyes ❇️
+## Top Derp Far-set Eyes
  
 <p align="center">
   <img alt="farsetderp4_F" src="https://github.com/user-attachments/assets/78190a0c-446a-4782-b3ba-7f5777bc193b" width="200" height="200">
@@ -198,7 +198,7 @@
   <img alt="farsetderp4_G" src="https://github.com/user-attachments/assets/8cf9bc94-820b-4b23-a524-d474e239dc55">
 </p>
 
-## Super-Top Derp Far-set Eyes ❇️
+## Super-Top Derp Far-set Eyes
 
 <p align="center">
   <img alt="farsetderp5_F" src="https://github.com/user-attachments/assets/4e93fc4f-759c-4a51-aa58-56211deb7501" width="200" height="200">
