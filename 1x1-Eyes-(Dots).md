@@ -2,7 +2,7 @@
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
-To animate this eye shape, you **MUST** also add a **Universal Mask 🟨** to the skin. To see how, [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
+To animate this eye shape, you **MUST** also add a **Universal Mask 🟨** to the skin. Learn more about [The Universal Mask](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
 
 <p align="center">
   <img alt="dots_M" src="https://github.com/user-attachments/assets/866862df-4fa2-430f-aedb-1eafe99eb81c" >
