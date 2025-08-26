@@ -93,6 +93,8 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="2NDeyebrows_M" src="https://github.com/user-attachments/assets/f1da668f-1936-4a0d-a7d0-e8084f81859e">
 </p>
 
+> **These eyebrows are for people who want them rendered above the first layer, so they show over hair, for example. They are less customizable than the regular eyebrows and can’t be made thinner.**
+
 ## Bottom 2nd Layer Eyebrows
 
 <p align="center">
