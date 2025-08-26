@@ -57,7 +57,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="eyebrows5_G" src="https://github.com/user-attachments/assets/1f7a1748-7ddf-4d00-84c5-09cbd47de7d1">
 </p>
 
-# Examples of skin PNG modification
+# Examples of skin PNG edits
 
 ## Example 1
 
