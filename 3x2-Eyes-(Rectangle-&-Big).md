@@ -1,4 +1,4 @@
-# Rectangle Eyes (3x2)
+# Rectangle Eyes (3x2) ❇️
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
@@ -20,7 +20,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="rectangle1_G" src="https://github.com/user-attachments/assets/e93e3aec-e8b0-41f9-bff6-84e785539031">
 </p>
 
-# Big Eyes (3x2)
+# Big Eyes (3x2) ❇️
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
