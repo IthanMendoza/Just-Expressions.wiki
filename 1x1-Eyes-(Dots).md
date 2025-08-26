@@ -8,8 +8,6 @@ To animate this eye shape, you **MUST** also add a **Universal Mask 🟨** to th
   <img alt="dots_M" src="https://github.com/user-attachments/assets/866862df-4fa2-430f-aedb-1eafe99eb81c" >
 </p>
 
-***
-
 ## Close-set Dots Eyes 
 
 You only need to paint the pixels for the eye set you want to use.
