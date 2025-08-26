@@ -1,5 +1,5 @@
 # All Eye Shapes
-Those shapes marked with a ⭐ are brand new in version 2.0. Those marked with a 🟥 have been reworked, so you'll need to reapply them to your skin using the corresponding guide. So... yeah, almost everything has changed. When I talk about a “Heavy Rework,” I really mean it.
+Those shapes marked with a **⭐ are brand new in version 2.0**. Those marked with a **🟥 have been reworked**, so you'll need to reapply them to your skin using the corresponding guide. So... yeah, almost everything has changed. When I talk about a “Heavy Rework,” I really mean it.
 
 <div align="center">
 
