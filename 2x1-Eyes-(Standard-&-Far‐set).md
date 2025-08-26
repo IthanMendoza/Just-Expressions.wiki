@@ -2,7 +2,7 @@
 
 # Standard Eyes (2x1)
 
-**Bottom Standard Eyes**
+## **Bottom Standard Eyes**
 
 <p align="center">
   <img alt="standard1_F" src="https://github.com/user-attachments/assets/fb98ebd8-a2e4-42cc-b3c7-a4472bacf9c0" width="200" height="200">
