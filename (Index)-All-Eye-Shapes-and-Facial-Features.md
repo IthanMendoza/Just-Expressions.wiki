@@ -19,7 +19,7 @@ Those shapes marked with a ⭐ are brand new in version 2.0. Those marked with a
 |----------|-----------|----------|-------------|
 | <img src="https://github.com/user-attachments/assets/6eab9ed0-8505-4eae-ad39-47b4a13b700b" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/1decdc65-be2b-4941-847f-b8e0e996b348" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/7e960ab2-78dc-4772-84e3-a019ffdeb5f5" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/8a8477ec-4b43-4679-8701-581a085f34cb" width="200" height="200"> |
 
-| **Cyclops (4x4 or 6x6 pupil)** ⭐ | **Single (2x2)** ⭐ |
+| **Cyclops (4x2)** ⭐ | **Single (2x2 or 4x4 pupil)** ⭐ |
 |-------------|------------|
 | <img src="https://github.com/user-attachments/assets/3c01c5e6-1a3c-46dc-ba7d-29fbd1218611" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/bee99212-2697-448f-a492-9123fe72c43c" width="200" height="200"> |
 
