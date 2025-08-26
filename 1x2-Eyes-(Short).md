@@ -1,4 +1,4 @@
-Short Eyes (1x2)
+# Short Eyes (1x2)
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
