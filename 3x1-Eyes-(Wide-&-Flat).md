@@ -1,8 +1,8 @@
 # Wide Eyes (3x1)
 
-👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
-## Bottom Wide Eyes
+## Bottom Wide Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -31,7 +31,7 @@
   <img alt="wide3_G" src="https://github.com/user-attachments/assets/90fdb89b-0739-4a3e-8599-689f38a44f80">
 </p>
 
-## Top Wide Eyes
+## Top Wide Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -42,7 +42,7 @@
   <img alt="wide4_G" src="https://github.com/user-attachments/assets/a0a54f25-645d-4715-b2ff-3c465c9bd1a3">
 </p>
 
-## Super-Top Wide Eyes
+## Super-Top Wide Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -53,9 +53,9 @@
   <img alt="wide5_G" src="https://github.com/user-attachments/assets/cc18026d-1a50-433c-a123-dc8a06ee1381">
 </p>
 
-# Flat Eyes (3x1)
+# Flat Eyes (3x1) ❇️
 
-👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 ❇️ **_New eye shape, added in version 2.0_**
 
