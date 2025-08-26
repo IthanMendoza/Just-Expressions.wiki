@@ -12,8 +12,6 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 
 ## Close-set Short Eyes
 
-You only need to paint the pixels for the eye set you want to use.
-
 <p align="center">
   <img alt="short11_F" src="https://github.com/user-attachments/assets/6c621fae-834d-41e2-b047-27ade4c62a10" width="200" height="200">
   <img alt="short12_F" src="https://github.com/user-attachments/assets/ecd31045-b898-471a-9fc7-bcb2bf5c9396" width="200" height="200">
@@ -22,13 +20,13 @@ You only need to paint the pixels for the eye set you want to use.
   <img alt="short15_F" src="https://github.com/user-attachments/assets/cf942708-014b-44da-bcba-3cbdb1e05abc" width="200" height="200">
 </p>
 
+You only need to paint the pixels for the eye set you want to use.
+
 <p align="center">
   <img alt="short1_G" src="https://github.com/user-attachments/assets/1be4b8e1-ed8c-4998-8d7a-8f895f09b5a1">
 </p>
 
 ## Far-set Short Eyes
-
-You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="short21_F" src="https://github.com/user-attachments/assets/1be4da3c-b508-45aa-a3e4-8139be3ea0e3" width="200" height="200">
@@ -37,6 +35,8 @@ You only need to paint the pixels for the eye set you want to use.
   <img alt="short24_F" src="https://github.com/user-attachments/assets/470a4a05-991b-4383-8713-1b868046445a" width="200" height="200">
   <img alt="short25_F" src="https://github.com/user-attachments/assets/2923e431-cc44-4492-89df-5075a73e726b" width="200" height="200">
 </p>
+
+You only need to paint the pixels for the eye set you want to use.
 
 <p align="center">
   <img alt="short2_G" src="https://github.com/user-attachments/assets/63337056-325e-4e17-9a07-d07d09627ceb">
