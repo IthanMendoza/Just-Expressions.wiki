@@ -1,4 +1,4 @@
-👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features) 
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 # Square Eyes (2x2)
 
@@ -38,16 +38,16 @@
   <img alt="square4_G" src="https://github.com/user-attachments/assets/306b6454-61dd-403f-89f4-92647ce10551">
 </p>
 
-# Far-set Square Eyes (2x2)
+# Far-set Square Eyes (2x2) ❇️
 
-👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Index)-All-Eye-Shapes-and-Facial-Features) 
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 ❇️ **_New eye shape, added in version 2.0_**. 
 
 
 Only available in this vertical position, and it also extends to the lateral sides of the head.
 
-To place the required pixels, you'll need to check this area in the skin PNG. If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn about the skin PNG Layout here.
+To place the required pixels, you'll need to check this area in the skin PNG. If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, to learn more about the skin PNG Layout [Click here.](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
 
 <p align="center">
   <img alt="farsetsquare_M" src="https://github.com/user-attachments/assets/0f14bcc2-2de1-4d24-893f-81cb83ebb335">
