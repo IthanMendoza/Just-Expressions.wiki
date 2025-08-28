@@ -62,29 +62,6 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="cyclops2_G" src="https://github.com/user-attachments/assets/2a38cf73-d62c-40a6-83c3-5c519188ef0b">
 </p>
 
-
-# Lateral Eyes (2x1) ❇️
-
-👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features)
-
-❇️ **_New eye shape, added in version 2.0_**
-
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
-
-<p align="center">
-  <img alt="lateral_M" src="https://github.com/user-attachments/assets/c3e86cba-4001-47cd-9de3-a243197cfc1f">
-</p>
-
-***
-
-<p align="center">
-  <img alt="lateral1_F1" src="https://github.com/user-attachments/assets/a5c22da2-8480-4f27-bc2c-68ee4572397b" width="200" height="200">
-  <img alt="lateral1_F2" src="https://github.com/user-attachments/assets/6315b7eb-8fd1-42fd-bbdb-bf52079409a3" width="200" height="200">
-</p>
-<p align="center">
-  <img alt="lateral1_G" src="https://github.com/user-attachments/assets/2cd6ccbb-3cc3-4081-bb99-a679da75e626">
-</p>
-
 # A Single Eye ❇️
 
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features)
@@ -113,4 +90,26 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 </p>
 <p align="center">
   <img alt="single2_G" src="https://github.com/user-attachments/assets/4a902802-ef24-421c-a9eb-ec3abc2f49e4">
+</p>
+
+# Lateral Eyes (2x1) ❇️
+
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features)
+
+❇️ **_New eye shape, added in version 2.0_**
+
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+
+<p align="center">
+  <img alt="lateral_M" src="https://github.com/user-attachments/assets/c3e86cba-4001-47cd-9de3-a243197cfc1f">
+</p>
+
+***
+
+<p align="center">
+  <img alt="lateral1_F1" src="https://github.com/user-attachments/assets/a5c22da2-8480-4f27-bc2c-68ee4572397b" width="200" height="200">
+  <img alt="lateral1_F2" src="https://github.com/user-attachments/assets/6315b7eb-8fd1-42fd-bbdb-bf52079409a3" width="200" height="200">
+</p>
+<p align="center">
+  <img alt="lateral1_G" src="https://github.com/user-attachments/assets/2cd6ccbb-3cc3-4081-bb99-a679da75e626">
 </p>
