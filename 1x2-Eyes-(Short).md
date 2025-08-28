@@ -1,5 +1,3 @@
-# Short Eyes (1x2)
-
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 To animate this eye shape, you **MUST** also add a **UNIVERSAL MASK 🟨** to the skin. Learn more about [The Universal Mask](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
@@ -10,7 +8,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="short_M" src="https://github.com/user-attachments/assets/da28b713-e108-4ccf-a3d3-3e1390e11306">
 </p>
 
-## Close-set Short Eyes
+# Close-set Short Eyes
 
 <p align="center">
   <img alt="short11_F" src="https://github.com/user-attachments/assets/6c621fae-834d-41e2-b047-27ade4c62a10" width="200" height="200">
@@ -26,7 +24,7 @@ You only need to paint the pixels for the eye set you want to use.
   <img alt="short1_G" src="https://github.com/user-attachments/assets/1be4b8e1-ed8c-4998-8d7a-8f895f09b5a1">
 </p>
 
-## Far-set Short Eyes
+# Far-set Short Eyes
 
 <p align="center">
   <img alt="short21_F" src="https://github.com/user-attachments/assets/1be4da3c-b508-45aa-a3e4-8139be3ea0e3" width="200" height="200">
