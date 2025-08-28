@@ -130,5 +130,3 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 <p align="center">
   <img alt="2NDeyebrows4_G" src="https://github.com/user-attachments/assets/b7dbed3e-c815-498e-9a4e-8d2484e39286">
 </p>
-
-# How to Enable Thin Eyebrows
