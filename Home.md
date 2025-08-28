@@ -14,14 +14,14 @@ This wiki also applies to other resource packs that use the animated features in
 
 ⚠️ Note: You cannot combine this pack with other player animation packs via the in-game resource pack menu.
 
-👉 If you want a quick overview of all the animated eye-types and face features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/All-Eye%E2%80%90types-and-Face-Features).
+👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features)
 
 ## TLDR Setup Guide
 Click the highlighted words for quick definitions and extra help.
 
-1. 🖼️ Get the skin PNG you want to animate.
+1. 🖼️ Get the [skin PNG](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#skin-png) you want to animate.
 > You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
-2. ✏️ Open an Image editor like Blockbench. 
+2. ✏️ Open an Image editor like [Blockbench ](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#blockbench). [Click here to go Blockbench Online](https://www.blockbench.net/) 
 > Blockbench is highly recommended because it's easy to use and its available both as an online tool and a downloadable app.
 3. 🔍 Use this wiki to find the guide for the eye-type or facial feature you want to animate.
 > Editing your skin involves painting extra pixels in specific areas of the image file. The exact placement of these pixels is explained in each corresponding guide.
