@@ -33,7 +33,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="mouth2A_G" src="https://github.com/user-attachments/assets/a5994705-a85b-4807-bde3-fba56a965866">
 </p>
 
-# Bottom short Mouth
+# Bottom Short Mouth
 
 <p align="center">
   <img alt="mouth2B_F" src="https://github.com/user-attachments/assets/6efba0a9-370c-481b-a659-6efbc3c0c1d5" width="200" height="200">
