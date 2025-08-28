@@ -21,7 +21,7 @@ Click the highlighted words for quick definitions and extra help.
 
 1. 🖼️ Get the [skin PNG](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#skin-png) you want to animate.
 > You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
-2. ✏️ Open an Image editor like [Blockbench](https://www.blockbench.net/).
+2. ✏️ Open an Image editor like [Blockbench.](https://www.blockbench.net/)
 > Blockbench is highly recommended: it's simple, online, and downloadable. 👉 [Quick Blockbench Guide](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#blockbench)
 3. 🔍 Use this wiki to find the guide for the eye-type or facial feature you want to animate.
 > Editing your skin involves painting extra pixels in specific areas of the image file. The exact placement of these pixels is explained in each corresponding guide.
