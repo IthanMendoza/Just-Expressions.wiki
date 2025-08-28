@@ -54,7 +54,7 @@
 
 👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
-## Bottom Derp Standard Eyes
+## Bottom Derp Eyes
 
 <p align="center">
   <img alt="derp1_F" src="https://github.com/user-attachments/assets/fb4c85b2-cc0e-479a-b249-a810f645f925" width="200" height="200">
@@ -63,7 +63,7 @@
   <img alt="derp1_G" src="https://github.com/user-attachments/assets/56663699-d753-4127-9c84-6b1b7609bb12">
 </p>
 
-## Lower-Mid Derp Standard Eyes
+## Lower-Mid Derp Eyes
 
 <p align="center">
   <img alt="derp2_F" src="https://github.com/user-attachments/assets/3a4bb19d-4e15-4270-9762-bed511b658b3" width="200" height="200">
@@ -72,7 +72,7 @@
   <img alt="derp2_G" src="https://github.com/user-attachments/assets/81d01562-6333-468a-bb99-6d8c2e92c9bc">
 </p>
 
-## Upper-Mid Derp Standard Eyes
+## Upper-Mid Derp Eyes
 
 <p align="center">
   <img alt="derp3_F" src="https://github.com/user-attachments/assets/db2c046a-e6e3-46e3-b310-37032bcdc68c" width="200" height="200">
@@ -81,7 +81,7 @@
   <img alt="derp3_G" src="https://github.com/user-attachments/assets/1b48b65e-f517-47b6-90c7-efa18a859da4">
 </p>
 
-## Top Derp Standard Eyes
+## Top Derp Eyes
 
 <p align="center">
   <img alt="derp4_F" src="https://github.com/user-attachments/assets/cfe6900b-7a34-46f5-a49b-c14a34ea2f61" width="200" height="200">
@@ -90,7 +90,7 @@
   <img alt="derp4_G" src="https://github.com/user-attachments/assets/8b1a59c8-b540-4c9b-9ee5-49efad5127e2">
 </p>
 
-## Super-Derp Standard Eyes ⭐
+## Super-Derp Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
