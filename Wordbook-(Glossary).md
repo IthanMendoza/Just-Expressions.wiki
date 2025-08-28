@@ -39,15 +39,13 @@ This is the new image you'll need to Upload to the Minecraft website skin change
 The skin image file follows a specific layout that determines where the head, torso, arms, legs, and their second-layer elements (like hats, jackets, sleeves, and pants) are textured.
 
 The image below shows a simplified version of this layout:
-* 🔴 **Red areas** represent the **first-layer** skin textures.
-* 🔵 **Blue areas** represent the **second-layer** skin textures.
+* 🟥 **Red areas** represent the **first-layer** skin textures.
+* 🟦 **Blue areas** represent the **second-layer** skin textures.
 
-In the guide images, you’ll notice that the pixels used for animated features are always placed near the 🔴 **Red (first-layer) areas**.
-This is because first-layer parts must always have a texture applied. If these areas contain transparent pixels, they will appear completely black in-game when the skin is rendered. 🔵 **Blue (second-layer) areas**, on the other hand, can have transparent pixels or might not be textured at all, so don't use them as reference points.
+In the guide images, you’ll notice that the pixels used for animated features are always placed near the 🟥 **Red (first-layer) areas**.
+This is because first-layer parts must always have a texture applied. If these areas contain transparent pixels, they will appear completely black in-game when the skin is rendered. 🟦 **Blue (second-layer) areas**, on the other hand, can have transparent pixels or might not be textured at all, so don't use them as reference points.
 
-Use the 🔴 **Red areas and the borders of the texture** as reference points when placing the necessary pixels for the animated features.
-
-The small 🟠 orange areas represent parts of the texture layout that are not used in the slim player model (The one with thinner arms). Keep these in mind when editing your skin image.
+Use the 🟥 **Red areas and the borders of the texture** as reference points when placing the necessary pixels for the animated features.
 
 
 
