@@ -1,5 +1,3 @@
-## Long Eyes (1x3)
-
 👉 Want to see all the eye shapes and facial features? [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
 To animate this eye shape, you **MUST** also add a **UNIVERSAL MASK 🟨** to the skin. Learn more about [The Universal Mask](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
@@ -10,7 +8,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="long_M" src="https://github.com/user-attachments/assets/e59be12c-5485-4ff2-90e7-807f82dde7ec">
 </p>
 
-## Close-set Long Eyes
+# Close-set Long Eyes
 
 <p align="center">
   <img alt="long11_F" src="https://github.com/user-attachments/assets/07856ad2-805f-4d96-9188-65b2e4b52f8e" width="200" height="200">
