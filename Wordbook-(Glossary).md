@@ -5,6 +5,20 @@ This layout defines where each body part head, arms, legs, torso and their secon
 
 > The layout is slightly different between the default and slim player models, only in the arm areas.
 
+# The Skin Layout
+
+The skin image file follows a specific layout that determines where the head, torso, arms, legs, and their second-layer elements (like hats, jackets, sleeves, and pants) are textured.
+
+The image below shows a simplified version of this layout:
+* 🟥 **Red areas** represent the **first-layer** skin textures.
+* 🟦 **Blue areas** represent the **second-layer** skin textures.
+
+In the guide images, you’ll notice that the pixels used for animated features are always placed near the **Red (first-layer) areas 🟥**.
+This is because first-layer parts must always have a texture applied. If these areas contain transparent pixels, they will appear completely black in-game when the skin is rendered. **Blue (second-layer) areas 🟦**, on the other hand, can have transparent pixels or might not be textured at all, so don't use them as reference points.
+
+Use the **Red areas 🟥 and the borders of the PNG** as reference points when placing the necessary pixels for the animated features.
+
+
 # Low-Resolution Image
 
 If you open your skin file in basic image editors (like the built-in Windows Photo Viewer), the image will appear very small, and it will be difficult to edit accurately.
@@ -34,18 +48,7 @@ Click the FIle tab and choose Export Model/Export Image
 It will now start downloading the edited skin PNG
 This is the new image you'll need to Upload to the Minecraft website skin changer, Essential Mod skin changer, or your Launcher Skin changer.
 
-# The Skin Layout
 
-The skin image file follows a specific layout that determines where the head, torso, arms, legs, and their second-layer elements (like hats, jackets, sleeves, and pants) are textured.
-
-The image below shows a simplified version of this layout:
-* 🟥 **Red areas** represent the **first-layer** skin textures.
-* 🟦 **Blue areas** represent the **second-layer** skin textures.
-
-In the guide images, you’ll notice that the pixels used for animated features are always placed near the **Red (first-layer) areas 🟥**.
-This is because first-layer parts must always have a texture applied. If these areas contain transparent pixels, they will appear completely black in-game when the skin is rendered. **Blue (second-layer) areas 🟦**, on the other hand, can have transparent pixels or might not be textured at all, so don't use them as reference points.
-
-Use the **Red areas 🟥 and the borders of the PNG** as reference points when placing the necessary pixels for the animated features.
 
 
 
