@@ -5,7 +5,7 @@ This layout defines where each body part head, arms, legs, torso and their secon
 
 > The layout is slightly different between the default and slim player models, only in the arm areas.
 
-# The Skin Layout
+# The Skin PNG Layout
 
 The skin image file follows a specific layout that determines where the head, torso, arms, legs, and their second-layer elements (like hats, jackets, sleeves, and pants) are textured.
 
