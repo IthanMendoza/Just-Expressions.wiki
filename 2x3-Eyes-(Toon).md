@@ -26,7 +26,7 @@
 
 ⭐ _New vertical offset, added in version 2.0_
 
-You will have to look a further down in the skin .png to place the necessary pixels.
+You will have to look a further down in the skin PNG to place the necessary pixels.
 
 <p align="center">
   <img alt="toon3_F" src="https://github.com/user-attachments/assets/bf5289fe-0d71-4f2c-8707-f6d1b6ca1e43" width="200" height="200">
