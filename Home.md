@@ -19,7 +19,7 @@ This wiki also applies to other resource packs that use the animated features in
 ## TLDR Setup Guide
 Click the highlighted words for quick definitions and extra help.
 
-1. 🖼️ Get the skin .png you want to animate.
+1. 🖼️ Get the skin PNG you want to animate.
 > You can download your current skin from the official Minecraft website, or browse and choose a new one from sites like NameMC or Skindex.
 2. ✏️ Open an Image editor like Blockbench. 
 > Blockbench is highly recommended because it's easy to use and its available both as an online tool and a downloadable app.
@@ -27,7 +27,7 @@ Click the highlighted words for quick definitions and extra help.
 > Editing your skin involves painting extra pixels in specific areas of the image file. The exact placement of these pixels is explained in each corresponding guide.
 4. 📝 Follow the related guide to edit your skin.
 > You can also use Photoshop, but Blockbench is more intuitive and user-friendly.
-5. 💾 Once all the edits are done, save the changes and replace your original skin .png with the edited one. 
+5. 💾 Once all the edits are done, save the changes and replace your original skin PNG with the edited one. 
 > Upload it using the Minecraft website, your launcher, or a skin changer like the Essential mod.
 ## Tutorial
 📺 You can watch all five steps demonstrated in the following video:
