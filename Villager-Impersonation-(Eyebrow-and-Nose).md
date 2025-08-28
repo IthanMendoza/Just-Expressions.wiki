@@ -40,6 +40,8 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="nose_F" src="https://github.com/user-attachments/assets/e674d30b-457c-458a-aab4-d2c688e11201" width="200">
 </p>
 
+In this example, a mouth and the villager eyebrow are also placed at the same time to show a complete set of villager facial features.
+
 <p align="center">
   <img alt="nose_G" src="https://github.com/user-attachments/assets/b14df4eb-128b-4937-879f-902a606c1556">
 </p>
