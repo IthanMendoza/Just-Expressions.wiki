@@ -50,6 +50,3 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 <p align="center">
   <img alt="eyelashes22_G" src="https://github.com/user-attachments/assets/99af679c-870f-4e47-b328-ea8b42acb89d">
 </p>
-
-
-# How to Enable thin Eyelashes
