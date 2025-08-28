@@ -63,7 +63,7 @@
   <img alt="derp1_G" src="https://github.com/user-attachments/assets/56663699-d753-4127-9c84-6b1b7609bb12">
 </p>
 
-## Lower Mid Derp Standard Eyes
+## Lower-Mid Derp Standard Eyes
 
 <p align="center">
   <img alt="derp2_F" src="https://github.com/user-attachments/assets/3a4bb19d-4e15-4270-9762-bed511b658b3" width="200" height="200">
@@ -72,7 +72,7 @@
   <img alt="derp2_G" src="https://github.com/user-attachments/assets/81d01562-6333-468a-bb99-6d8c2e92c9bc">
 </p>
 
-## Upper Mid Derp Standard Eyes
+## Upper-Mid Derp Standard Eyes
 
 <p align="center">
   <img alt="derp3_F" src="https://github.com/user-attachments/assets/db2c046a-e6e3-46e3-b310-37032bcdc68c" width="200" height="200">
@@ -90,7 +90,7 @@
   <img alt="derp4_G" src="https://github.com/user-attachments/assets/8b1a59c8-b540-4c9b-9ee5-49efad5127e2">
 </p>
 
-## Super Derp Standard Eyes ⭐
+## Super-Derp Standard Eyes ⭐
 
 ⭐ _New vertical offset, added in version 2.0_
 
@@ -116,7 +116,7 @@
   <img alt="farset1_G" src="https://github.com/user-attachments/assets/a15de03b-a809-4d57-885d-258be51fe115">
 </p>
 
-## Lower Mid Far-set Eyes
+## Lower-Mid Far-set Eyes
 
 <p align="center">
   <img alt="farset2_F" src="https://github.com/user-attachments/assets/bf09cd85-988f-4939-a272-3b7ece0b03c6" width="200" height="200">
@@ -125,7 +125,7 @@
   <img alt="farset2_G" src="https://github.com/user-attachments/assets/a5cd8a76-6abf-41ce-adf0-3ef87991d9ec">
 </p>
 
-## Upper Mid Far-set Eyes
+## Upper-Mid Far-set Eyes
 
 <p align="center">
   <img alt="farset3_F" src="https://github.com/user-attachments/assets/491720f2-c872-4230-8be9-a985d31d2074" width="200" height="200">
@@ -171,7 +171,7 @@
   <img alt="farsetderp1_G" src="https://github.com/user-attachments/assets/0d935e88-b2c5-4856-b85d-c194b83f336d">
 </p>
 
-## Lower Mid Derp Far-set Eyes
+## Lower-Mid Derp Far-set Eyes
 
 <p align="center">
   <img alt="farsetderp2_F" src="https://github.com/user-attachments/assets/1fc15e37-e14c-4cc6-8c97-746e22374f9e" width="200" height="200">
@@ -180,7 +180,7 @@
   <img alt="farsetderp2_G" src="https://github.com/user-attachments/assets/2ce2a80c-e920-4a1b-a767-b337b94abef2">
 </p>
 
-## Upper Mid Derp Far-set Eyes
+## Upper-Mid Derp Far-set Eyes
 
 <p align="center">
   <img alt="farsetderp3_F" src="https://github.com/user-attachments/assets/602c7282-80a9-4528-bab9-99fb6a9b36fd" width="200" height="200">
