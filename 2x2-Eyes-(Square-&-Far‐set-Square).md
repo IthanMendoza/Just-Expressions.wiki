@@ -50,7 +50,7 @@ Only available in this vertical position, and it also extends to the lateral sid
 To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
 
 <p align="center">
-  <img alt="farsetsquare_M" src="https://github.com/user-attachments/assets/d906acc4-296f-4db4-8b32-665628f4436f">
+  <img alt="farsetsquare_M" src="https://github.com/user-attachments/assets/ca4c8220-0bce-45f8-ae19-26af7739f174">
 </p>
 
 ***
@@ -62,5 +62,5 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 **The Magenta areas 🟪** are pixels that only exist in the **Wide Player Model** (the one with 4-pixel-wide arms). In the **Slim Player Model** (the one with 3-pixel-wide arms), those **Magenta areas 🟪** will appear transparent, so keep that in mind while editing your skin.
 
 <p align="center">
-  <img alt="farsetsquare1_G" src="https://github.com/user-attachments/assets/9494b5ae-deaf-422f-b3bc-be3364941b43">
+  <img alt="farsetsquare1_G" src="https://github.com/user-attachments/assets/dbdec66d-a114-401a-a219-0866e55ecc90">
 </p>
