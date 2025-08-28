@@ -11,10 +11,10 @@ Its purpose is to hide the non-animated face, ensuring that only the animated fe
 
 # How do I do it?
 
-1. Locate the head texture in your skin .png. It's always in the same area of the skin .png.
+1. Locate the head texture in your skin PNG. It's always in the same area of the skin PNG.
 2. In Blockbench, use the selection tool to select the face area of the skin. This is an 8x8 pixel section of the head.
 3. Press Ctrl + C to copy the selected face area, then immediately press Ctrl + V to paste it. You’ll now be able to move the duplicated face.
-4. Move the duplicated face to the upper right corner of the skin .png (as shown in the image below).
+4. Move the duplicated face to the upper right corner of the skin PNG (as shown in the image below).
 5. Press Escape to exit selection mode. Then, using the pixel brush and the color picker, edit the duplicated face to remove any facial features.
 
 The goal of the Universal Mask is to remove any duplicate features that would otherwise overlap with the animated ones.
