@@ -50,7 +50,7 @@
   <img alt="standard5_G" src="https://github.com/user-attachments/assets/016df5e0-696d-4122-a136-ff7af3d39e21">
 </p>
 
-# Derp Standard Eyes (2x1)
+# Derp Eyes (2x1)
 
 👉 To see all the eye-types and facial features the resource pack has [Click here](https://github.com/IthanMendoza/Just-Expressions/wiki/(Full-List)-All-Eye-Shapes-and-Facial-Features) 
 
