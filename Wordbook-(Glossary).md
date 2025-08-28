@@ -24,7 +24,7 @@ Use the **Red areas 🟥 and the borders of the PNG** as reference points when p
 If you open your skin file in basic image editors (like the built-in Windows Photo Viewer), the image will appear very small, and it will be difficult to edit accurately.
 
 That’s why it’s important to use a program designed to handle low-resolution textures.
-We recommend Blockbench, a free and user-friendly tool specifically made for editing Minecraft textures. It includes just the tools you need, nothing overwhelming.
+I recommend Blockbench, a free and user-friendly tool specifically made for editing Minecraft textures. It includes just the tools you need, nothing overwhelming.
 
 You can also use Photoshop if you’re familiar with it, but it’s not ideal for beginners for this specific type of editing.
 
