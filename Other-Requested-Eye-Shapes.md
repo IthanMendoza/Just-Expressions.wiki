@@ -4,7 +4,7 @@
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="curious_M" src="https://github.com/user-attachments/assets/83d49c72-7961-414d-a595-aa8174ad390c">
@@ -34,7 +34,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="cyclops_M" src="https://github.com/user-attachments/assets/180d110a-371c-41c2-a7ac-39121b4ce487">
@@ -68,7 +68,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="single_M" src="https://github.com/user-attachments/assets/0cf123d1-a4a8-418e-8e22-c4c4ebc4441b">
@@ -98,7 +98,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="lateral_M" src="https://github.com/user-attachments/assets/c3e86cba-4001-47cd-9de3-a243197cfc1f">
