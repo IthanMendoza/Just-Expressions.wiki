@@ -8,7 +8,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
   <img alt="eyelashes_M" src="https://github.com/user-attachments/assets/cf164e6f-97f4-42a0-b8f2-ffb5e9819014">
 </p>
 
-# Short Eyelashes (for 2x1 Standard Eyes)
+# Short Eyelashes (for 2x1 Eyes)
 
 ## Bottom Short Eyelashes
 
@@ -29,7 +29,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 </p>
 
 
-# Long Eyelashes (for 2x2 Square Eyes) ❇️
+# Long Eyelashes (for 2x2 Eyes) ❇️
 
 ❇️ **_New facial feature, added in version 2.0_**
 
