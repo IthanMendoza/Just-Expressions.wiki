@@ -4,7 +4,7 @@
 
 To animate this facial feature, you **MUST** also add a **UNIVERSAL MASK 🟨** to the skin. Learn more about [The Universal Mask](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="eyebrows_M" src="https://github.com/user-attachments/assets/d8f130ea-d956-472c-8bbd-453e9035be7d">
@@ -87,7 +87,7 @@ To make shorter eyebrows for far-set eye shapes, you'll just need to paint some 
 
 To animate this facial feature, you **MUST** also add a **UNIVERSAL MASK 🟨** to the skin. Learn more about [The Universal Mask](https://github.com/IthanMendoza/Just-Expressions/wiki/What-is-The-Universal-Mask)
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="2NDeyebrows_M" src="https://github.com/user-attachments/assets/f1da668f-1936-4a0d-a7d0-e8084f81859e">
