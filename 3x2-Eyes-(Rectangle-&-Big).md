@@ -26,7 +26,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 
 ❇️ **_New eye shape, added in version 2.0_**
 
-To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
+To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-png-layout)
 
 <p align="center">
   <img alt="rectangle_M" src="https://github.com/user-attachments/assets/49adc096-6e87-4797-8125-456b1a5082fa">
