@@ -37,7 +37,7 @@ To place the required pixels, **you'll need to check this area in the skin PNG.*
 To place the required pixels, **you'll need to check this area in the skin PNG.** If you don’t know what these **Red areas 🟥** and **Blue areas 🟦** mean, learn more about the [skin PNG Layout](https://github.com/IthanMendoza/Just-Expressions/wiki/Wordbook-(Glossary)#the-skin-layout)
 
 <p align="center">
-  <img alt="cyclops_M" src="https://github.com/user-attachments/assets/d7808353-ff8e-4b4a-bf73-08bc6d026af6">
+  <img alt="cyclops_M" src="https://github.com/user-attachments/assets/180d110a-371c-41c2-a7ac-39121b4ce487">
 </p>
 
 ## Bottom Cyclops Eye
