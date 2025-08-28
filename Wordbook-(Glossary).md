@@ -1,5 +1,5 @@
-# Skin Image File (Skin .png)
-The skin image file is a .png file used by Minecraft to display the player’s skin texture.
+# Skin PNG
+The skin image file is a PNG file used by Minecraft to display the player’s skin texture.
 It’s a low-resolution image, 64×64 pixels size, and follows a structured UV layout.
 This layout defines where each body part head, arms, legs, torso and their second layers like headwear (hat), jacket, sleeves, and pants get their texture in-game.
 
@@ -26,12 +26,12 @@ It’s widely used for creating Minecraft textures and low-poly models, making i
 Once inside Blockbench:
 
 1. Click the File tab and choose New Model.
-2. Select your skin .png file to load it into the editor.
+2. Select your skin PNG file to load it into the editor.
 3. You’re now ready to start editing and adding animated facial features.
 
 ## Saving the final image
 Click the FIle tab and choose Export Model/Export Image
-It will now start downloading the edited skin .png
+It will now start downloading the edited skin PNG
 This is the new image you'll need to Upload to the Minecraft website skin changer, Essential Mod skin changer, or your Launcher Skin changer.
 
 # The Skin Layout
